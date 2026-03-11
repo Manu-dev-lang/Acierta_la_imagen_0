@@ -1,0 +1,24 @@
+{
+  "name": "Descubre la Imagen - Chainsaw Man",
+  "short_name": "SawMan",
+  "description": "Elimina las imágenes de Reze, Denji y Makima para descubrir el mensaje oculto. ¡Explosiones y fondo épico!",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#ffff00",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icono.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "img/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
